@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.example.androidfinalproject.MainActivity">
+    <item
+        android:id="@+id/show_history_setting"
+        android:orderInCategory="100"
+        android:title="@string/show_history_text"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/clear_history_setting"
+        android:orderInCategory="101"
+        android:title="@string/clear_history_text"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/about"
+        android:orderInCategory="102"
+        android:title="@string/about"
+        app:showAsAction="never" />
+
+</menu>

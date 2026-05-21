@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Android Final Project</string>
+    <string name="action_settings">Settings</string>
+    <string name="about_text">Benny Attias\'s Final Exam Project for MCOO 255 Spring \'26</string>
+    <string name="background">Background</string>
+    <string name="banner_text">Please choose the number of dice (1 or 2)</string>
+    <string-array name="dice_count_options">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string name="dice_roll_filler_value">#</string>
+    <string name="show_history_text">Show History</string>
+    <string name="clear_history_text">Clear History</string>
+    <string name="about">About</string>
+</resources>

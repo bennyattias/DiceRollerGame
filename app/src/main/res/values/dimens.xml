@@ -1,0 +1,16 @@
+<resources>
+    <dimen name="fab_margin">180dp</dimen>
+    <dimen name="default_activity_margin">8dp</dimen>
+    <dimen name="double_activity_margin">16dp</dimen>
+    <dimen name="default_button_text_margin">26dp</dimen>
+    <dimen name="slim_margin">4dp</dimen>
+    <dimen name="fab_margin_bottom">28dp</dimen>
+    <dimen name="fab_height">131dp</dimen>
+    <dimen name="spinner_height">40dp</dimen>
+    <dimen name="spinner_top_margin">10dp</dimen>
+    <dimen name="spinner_bottom_margin">10dp</dimen>
+    <dimen name="result_text_size">150dp</dimen>
+    <dimen name="result_view_height">0dp</dimen>
+    <dimen name="result_view_width_land">0dp</dimen>
+
+</resources>
